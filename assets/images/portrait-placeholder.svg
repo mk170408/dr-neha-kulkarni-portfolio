@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" fill="none" role="img" aria-label="Portrait placeholder for Dr. Neha Kulkarni">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EFFF"/>
+      <stop offset="55%" stop-color="#EDE5FF"/>
+      <stop offset="100%" stop-color="#DDD2FE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blazer" x1="120" y1="360" x2="360" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#311068"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="170" y1="120" x2="310" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D1B4E"/>
+      <stop offset="100%" stop-color="#1E1035"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="580" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="240" cy="220" r="190" fill="url(#glow)"/>
+  <!-- Subtle architectural arches -->
+  <path d="M56 580V220C56 118.379 138.379 36 240 36C341.621 36 424 118.379 424 220V580" stroke="#C4B5FD" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Hair back -->
+  <path d="M162 218C162 152 197 116 240 116C283 116 318 152 318 218V296C318 312 302 324 286 324H194C178 324 162 312 162 296V218Z" fill="url(#hair)"/>
+  <!-- Neck & shoulders -->
+  <path d="M214 294H266V356H214V294Z" fill="#E2B49A"/>
+  <path d="M214 304C226 318 254 318 266 304V322C250 330 230 330 214 322V304Z" fill="#D19D80"/>
+  <!-- White blouse -->
+  <path d="M180 356L240 434L300 356L278 344H202L180 356Z" fill="#FFFFFF"/>
+  <!-- Blazer -->
+  <path d="M96 580L116 422C122 378 156 350 202 344L240 446L278 344C324 350 358 378 364 422L384 580H96Z" fill="url(#blazer)"/>
+  <!-- Lapels -->
+  <path d="M202 344L240 446L212 456L176 376L202 344Z" fill="#5B21B6"/>
+  <path d="M278 344L240 446L268 456L304 376L278 344Z" fill="#5B21B6"/>
+  <!-- Subtle gold/lavender lapel pin -->
+  <circle cx="282" cy="404" r="5" fill="#C4B5FD"/>
+  <!-- Face -->
+  <rect x="186" y="144" width="108" height="154" rx="54" fill="#E8BEA6"/>
+  <!-- Hair front sweep -->
+  <path d="M184 196C184 148 210 124 244 124C278 124 300 150 300 194C284 176 264 166 240 166C218 166 198 178 184 196Z" fill="url(#hair)"/>
+  <!-- Glasses -->
+  <rect x="196" y="200" width="38" height="24" rx="8" stroke="#4C1D95" stroke-width="3" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="246" y="200" width="38" height="24" rx="8" stroke="#4C1D95" stroke-width="3" fill="#FFFFFF" fill-opacity="0.18"/>
+  <path d="M234 210H246" stroke="#4C1D95" stroke-width="3"/>
+  <!-- Eyes -->
+  <circle cx="215" cy="212" r="3.5" fill="#2D1B4E"/>
+  <circle cx="265" cy="212" r="3.5" fill="#2D1B4E"/>
+  <!-- Warm smile -->
+  <path d="M222 254C232 264 248 264 258 254" stroke="#9C5B4B" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Bindi -->
+  <circle cx="240" cy="193" r="2.6" fill="#7C3AED"/>
+  <!-- Editorial badge -->
+  <rect x="28" y="28" width="154" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="48" cy="45" r="5" fill="#7C3AED"/>
+  <text x="62" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#4C1D95">Portrait Placeholder</text>
+</svg>

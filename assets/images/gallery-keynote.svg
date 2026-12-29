@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="24" fill="#F3EFFF"/>
+  <rect x="44" y="44" width="712" height="330" rx="20" fill="url(#g1)"/>
+  <!-- Stage screen network graphic -->
+  <circle cx="240" cy="190" r="58" stroke="#C4B5FD" stroke-width="2.5" stroke-opacity="0.7"/>
+  <circle cx="240" cy="190" r="28" fill="#C4B5FD" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M298 190H410M410 190L480 138M410 190L492 236" stroke="#C4B5FD" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="480" cy="138" r="14" fill="#FFFFFF"/>
+  <circle cx="492" cy="236" r="14" fill="#C4B5FD"/>
+  <rect x="540" y="110" width="160" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="540" y="142" width="124" height="12" rx="6" fill="#C4B5FD" fill-opacity="0.75"/>
+  <rect x="540" y="168" width="142" height="12" rx="6" fill="#C4B5FD" fill-opacity="0.55"/>
+  <rect x="540" y="210" width="110" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.2" stroke="#C4B5FD"/>
+  <!-- Podium & speaker -->
+  <rect x="118" y="300" width="82" height="110" rx="10" fill="#311068"/>
+  <circle cx="159" cy="264" r="20" fill="#E8BEA6"/>
+  <path d="M132 302C132 288 144 282 159 282C174 282 186 288 186 302V312H132V302Z" fill="#C4B5FD"/>
+  <!-- Audience silhouettes -->
+  <g fill="#4C1D95" fill-opacity="0.22">
+    <circle cx="120" cy="450" r="24"/><rect x="86" y="478" width="68" height="44" rx="22"/>
+    <circle cx="240" cy="450" r="24"/><rect x="206" y="478" width="68" height="44" rx="22"/>
+    <circle cx="360" cy="450" r="24"/><rect x="326" y="478" width="68" height="44" rx="22"/>
+    <circle cx="480" cy="450" r="24"/><rect x="446" y="478" width="68" height="44" rx="22"/>
+    <circle cx="600" cy="450" r="24"/><rect x="566" y="478" width="68" height="44" rx="22"/>
+    <circle cx="700" cy="450" r="24"/><rect x="666" y="478" width="68" height="44" rx="22"/>
+  </g>
+</svg>

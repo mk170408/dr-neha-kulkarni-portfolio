@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="24" fill="#F3EFFF"/>
+  <rect x="64" y="64" width="672" height="432" rx="26" fill="#4C1D95"/>
+  <circle cx="400" cy="240" r="136" fill="#7C3AED" fill-opacity="0.35"/>
+  <circle cx="400" cy="240" r="96" fill="#C4B5FD" fill-opacity="0.22" stroke="#C4B5FD" stroke-width="2"/>
+  <!-- Trophy -->
+  <path d="M350 176H450V226C450 254 428 276 400 276C372 276 350 254 350 226V176Z" fill="#FFFFFF"/>
+  <path d="M350 192H324C324 222 336 238 354 240" stroke="#C4B5FD" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 192H476C476 222 464 238 446 240" stroke="#C4B5FD" stroke-width="8" stroke-linecap="round"/>
+  <rect x="386" y="276" width="28" height="42" fill="#C4B5FD"/>
+  <rect x="352" y="318" width="96" height="22" rx="8" fill="#FFFFFF"/>
+  <rect x="252" y="378" width="296" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="304" y="410" width="192" height="14" rx="7" fill="#C4B5FD" fill-opacity="0.75"/>
+</svg>
